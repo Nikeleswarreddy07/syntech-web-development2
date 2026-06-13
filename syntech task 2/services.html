@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | NovaTech Solutions</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">Nova<span>Tech</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html" class="active">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <h1>Our Services</h1>
+    <p>Comprehensive digital services designed to help your business succeed online.</p>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="services-grid">
+        <article class="service-card">
+          <span class="service-number">Service 01</span>
+          <h3>Web Development</h3>
+          <p>
+            We build fast, secure, and scalable websites and web applications using
+            modern frameworks and best practices.
+          </p>
+          <ul class="service-list">
+            <li>Custom website development</li>
+            <li>Responsive &amp; mobile-first design</li>
+            <li>E-commerce solutions</li>
+            <li>Performance optimization</li>
+          </ul>
+        </article>
+
+        <article class="service-card">
+          <span class="service-number">Service 02</span>
+          <h3>UI/UX Design</h3>
+          <p>
+            Our design team creates intuitive, beautiful interfaces that enhance
+            user experience and strengthen your brand identity.
+          </p>
+          <ul class="service-list">
+            <li>User research &amp; wireframing</li>
+            <li>Visual design &amp; prototyping</li>
+            <li>Design systems</li>
+            <li>Usability testing</li>
+          </ul>
+        </article>
+
+        <article class="service-card">
+          <span class="service-number">Service 03</span>
+          <h3>Digital Marketing</h3>
+          <p>
+            Reach your target audience with data-driven marketing strategies
+            that increase visibility and drive conversions.
+          </p>
+          <ul class="service-list">
+            <li>Search engine optimization</li>
+            <li>Social media management</li>
+            <li>Content strategy</li>
+            <li>Analytics &amp; reporting</li>
+          </ul>
+        </article>
+
+        <article class="service-card">
+          <span class="service-number">Service 04</span>
+          <h3>Brand Strategy</h3>
+          <p>
+            Define and refine your brand with a cohesive strategy that resonates
+            with your audience across all touchpoints.
+          </p>
+          <ul class="service-list">
+            <li>Brand identity development</li>
+            <li>Logo &amp; visual assets</li>
+            <li>Brand guidelines</li>
+            <li>Market positioning</li>
+          </ul>
+        </article>
+
+        <article class="service-card">
+          <span class="service-number">Service 05</span>
+          <h3>Cloud &amp; Hosting</h3>
+          <p>
+            Reliable hosting and cloud infrastructure to keep your applications
+            running smoothly with maximum uptime.
+          </p>
+          <ul class="service-list">
+            <li>Cloud deployment</li>
+            <li>Server management</li>
+            <li>Security &amp; backups</li>
+            <li>24/7 monitoring</li>
+          </ul>
+        </article>
+
+        <article class="service-card">
+          <span class="service-number">Service 06</span>
+          <h3>Consulting</h3>
+          <p>
+            Expert guidance to help you make informed technology decisions and
+            plan your digital transformation roadmap.
+          </p>
+          <ul class="service-list">
+            <li>Technology audits</li>
+            <li>Project planning</li>
+            <li>Process optimization</li>
+            <li>Team training</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <h2>Need a Custom Solution?</h2>
+    <p>Tell us about your requirements and we will craft a plan that fits your budget and timeline.</p>
+    <a href="contact.html" class="btn btn-primary">Request a Quote</a>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Nova<span>Tech</span></a>
+        <p>Delivering innovative digital solutions for businesses of all sizes since 2020.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@novatech.com">hello@novatech.com</a></li>
+          <li><a href="tel:+1234567890">+1 (234) 567-890</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 NovaTech Solutions. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector(".nav-toggle");
+    const nav = document.querySelector(".main-nav");
+
+    toggle.addEventListener("click", () => {
+      nav.classList.toggle("open");
+      toggle.setAttribute(
+        "aria-expanded",
+        nav.classList.contains("open")
+      );
+    });
+  </script>
+</body>
+</html>

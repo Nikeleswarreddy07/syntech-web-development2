@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | NovaTech Solutions</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">Nova<span>Tech</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Building Digital Solutions That Matter</h1>
+    <p>We help businesses grow with modern web design, development, and digital strategy tailored to your goals.</p>
+    <div class="hero-buttons">
+      <a href="services.html" class="btn btn-primary">Our Services</a>
+      <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Why Choose Us</h2>
+      <p class="section-subtitle">We combine creativity, technology, and strategy to deliver results that stand out.</p>
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="feature-icon">01</div>
+          <h3>Expert Team</h3>
+          <p>Skilled professionals with years of experience in design, development, and digital marketing.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">02</div>
+          <h3>Quality Focused</h3>
+          <p>Every project is built with attention to detail, performance, and long-term reliability.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">03</div>
+          <h3>Client First</h3>
+          <p>We listen, collaborate, and tailor solutions to meet your unique business needs.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">What We Do</h2>
+      <p class="section-subtitle">From concept to launch, we provide end-to-end digital services.</p>
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="feature-icon">W</div>
+          <h3>Web Development</h3>
+          <p>Custom websites and web applications built with modern, responsive technologies.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">D</div>
+          <h3>UI/UX Design</h3>
+          <p>User-centered designs that are intuitive, accessible, and visually engaging.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">S</div>
+          <h3>Digital Strategy</h3>
+          <p>Data-driven planning to help your brand reach the right audience online.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <h2>Ready to Start Your Project?</h2>
+    <p>Let's work together to bring your ideas to life.</p>
+    <a href="contact.html" class="btn btn-primary">Contact Us Today</a>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Nova<span>Tech</span></a>
+        <p>Delivering innovative digital solutions for businesses of all sizes since 2020.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@novatech.com">hello@novatech.com</a></li>
+          <li><a href="tel:+1234567890">+1 (234) 567-890</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 NovaTech Solutions. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector(".nav-toggle");
+    const nav = document.querySelector(".main-nav");
+
+    toggle.addEventListener("click", () => {
+      nav.classList.toggle("open");
+      toggle.setAttribute(
+        "aria-expanded",
+        nav.classList.contains("open")
+      );
+    });
+  </script>
+</body>
+</html>
